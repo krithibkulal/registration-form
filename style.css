@@ -1,0 +1,91 @@
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center container */
+.container {
+    width: 350px;
+    margin: 60px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.profile-container{
+margin:30px;
+padding-left: 30 px;
+ border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width:350px;
+  width: 60%;
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Input fields */
+input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* File input spacing */
+input[type="file"] {
+    border: none;
+}
+
+/* Buttons */
+button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 45%;
+    border: none;
+    border-radius: 8px;
+    background: #007bff;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+    background: #0056b3;
+}
+
+/* Profile image */
+img {
+    border-radius:10px;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+/* Disabled input look */
+input:disabled {
+    background: #eee;
+}
+
+/* Align buttons side by side */
+button + button {
+    margin-left: 10px;
+}
