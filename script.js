@@ -1,4 +1,4 @@
-// -------- VALIDATION --------
+
 function validateEmail(email) {
     return email.includes("@") && email.includes(".");
 }
@@ -7,7 +7,7 @@ function validatePhone(phone) {
     return phone.length === 10 && !isNaN(phone);
 }
 
-// -------- REGISTER PAGE --------
+
 let form = document.getElementById("registerForm");
 
 if (form) {
@@ -67,14 +67,17 @@ if (user && document.getElementById("img")) {
     document.getElementById("img").src = user.image;
 }
 
-// -------- EDIT --------
+
 function edit() {
     document.getElementById("name").disabled = false;
     document.getElementById("email").disabled = false;
     document.getElementById("phone").disabled = false;
+
+    document.getElementById("photoLabel").style.display="block";
+    document.getElementById("newPhoto").style.display="block";
 }
 
-// -------- SAVE --------
+
 function save() {
 
     let user = JSON.parse(localStorage.getItem("user"));
