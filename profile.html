@@ -10,7 +10,6 @@
 
 <div class="profile-container">
 <h2>My Profile</h2>
-
 <img id="img" width="150"><br><br>
 
 <label>Name</label><br>
@@ -22,8 +21,8 @@
 <label>Phone</label><br>
 <input type="tel" id="phone" disabled><br><br>
 
-<label>Change Photo</label><br>
-<input type="file" id="newPhoto" accept="image/png, image/jpeg"><br><br>
+<label id="photoLabel" style="display:none;">Change Photo</label><br>
+<input type="file" id="newPhoto" accept="image/png, image/jpeg" style="display:none;"><br><br>
 
 <button onclick="edit()">Edit</button>
 <button onclick="save()">Save</button>
